@@ -1,0 +1,2 @@
+DATABASE_DIRECTORY = "data"
+DATABASE_FILENAME = "database.json"
